@@ -1,0 +1,129 @@
+{
+  "feeds": {
+    "anderson-koch-ford": {
+      "last_updated": "2026-12-19",
+      "rows": 298
+    },
+    "bachmans": {
+      "last_updated": "2026-12-19",
+      "rows": 1046
+    },
+    "bee-line": {
+      "last_updated": "2026-12-19",
+      "rows": 232
+    },
+    "borton-volvo": {
+      "last_updated": "2026-12-19",
+      "rows": 421
+    },
+    "candyland": {
+      "last_updated": "2026-12-19",
+      "rows": 388
+    },
+    "carlson-toyota": {
+      "last_updated": "2026-09-23",
+      "rows": 472
+    },
+    "dahl-cdjr-rhinelander": {
+      "last_updated": "2026-12-19",
+      "rows": 118
+    },
+    "dahl-cdjr-rochester": {
+      "last_updated": "2026-12-19",
+      "rows": 214
+    },
+    "dahl-cdjr-stevens-point": {
+      "last_updated": "2026-12-19",
+      "rows": 114
+    },
+    "dahl-chevrolet-winona": {
+      "last_updated": "2026-09-23",
+      "rows": 89
+    },
+    "dahl-gmc-winona": {
+      "last_updated": "2026-09-23",
+      "rows": 23
+    },
+    "dahl-honda-onalaska": {
+      "last_updated": "2026-12-19",
+      "rows": 122
+    },
+    "dahl-honda-sheboygan": {
+      "last_updated": "2026-12-19",
+      "rows": 154
+    },
+    "dahl-honda-stevens-point": {
+      "last_updated": "2026-12-19",
+      "rows": 133
+    },
+    "dahl-hyundai-lacrosse": {
+      "last_updated": "2026-12-19",
+      "rows": 249
+    },
+    "dahl-hyundai-rochester": {
+      "last_updated": "2026-12-19",
+      "rows": 372
+    },
+    "dahl-mazda": {
+      "last_updated": "2026-12-19",
+      "rows": 146
+    },
+    "dahl-subaru-lacrosse": {
+      "last_updated": "2026-12-19",
+      "rows": 223
+    },
+    "dahl-subaru-sheboygan": {
+      "last_updated": "2026-12-19",
+      "rows": 81
+    },
+    "dahl-toyota-sheboygan": {
+      "last_updated": "2026-12-19",
+      "rows": 118
+    },
+    "dahl-toyota-winona": {
+      "last_updated": "2026-12-19",
+      "rows": 115
+    },
+    "fury-ford-waconia": {
+      "last_updated": "2026-12-19",
+      "rows": 144
+    },
+    "fury-gmc-forest-lake": {
+      "last_updated": "2026-12-19",
+      "rows": 154
+    },
+    "fury-motors-south-st-paul": {
+      "last_updated": "2026-12-19",
+      "rows": 323
+    },
+    "fury-motors-stillwater": {
+      "last_updated": "2026-12-19",
+      "rows": 193
+    },
+    "mankato-motors": {
+      "last_updated": "2026-12-19",
+      "rows": 421
+    },
+    "olivia-chrysler": {
+      "last_updated": "2026-12-19",
+      "rows": 142
+    },
+    "park-chrysler-jeep": {
+      "last_updated": "2026-09-23",
+      "rows": 369
+    },
+    "pischke-motors": {
+      "last_updated": "2026-12-19",
+      "rows": 189
+    },
+    "st-cloud-toyota": {
+      "last_updated": "2026-12-19",
+      "rows": 381
+    },
+    "white-bear-lincoln": {
+      "last_updated": "2026-12-19",
+      "rows": 235
+    }
+  },
+  "generated": "2026-12-19"
+}
